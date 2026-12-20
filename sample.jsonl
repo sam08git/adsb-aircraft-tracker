@@ -1,0 +1,3 @@
+{"icao":"ABC123","lat":13.0,"lon":80.0,"timestamp":1}
+{"icao":"ABC123","lat":13.1,"lon":80.1,"timestamp":2}
+{"icao":"DEF456","lat":12.9,"lon":80.2,"timestamp":1}
